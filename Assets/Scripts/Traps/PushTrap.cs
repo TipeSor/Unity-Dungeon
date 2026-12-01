@@ -1,0 +1,2 @@
+public class PushTrap : DirectionalTrap {
+}

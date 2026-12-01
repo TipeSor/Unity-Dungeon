@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b64f8dc3e69d10e45a4fe5a3335dbd31, type: 3}
+  m_Name: DartTrap
+  m_EditorClassIdentifier: Assembly-CSharp::TrapDefinition
+  Name: Dart Trap
+  Description: 
+  Icon: {fileID: 21300000, guid: 33e2a23b129abe019b754dad96809f86, type: 3}
+  Cost: 0
+  Prefab: {fileID: 352827014067300560, guid: 347b5d24a23cfb1c5ac3228b50b10841, type: 3}
+  BlocksEnemyPath: 0

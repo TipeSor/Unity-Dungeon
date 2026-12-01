@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da5ca65cdc12cef5ad70b28a1e57977, type: 3}
+  m_Name: Basic
+  m_EditorClassIdentifier: Assembly-CSharp::WorldTileset
+  _mappings:
+  - key: {fileID: 11400000, guid: 82b5f5d513b5fa8f98a8af5fd115f72d, type: 2}
+    value: {fileID: 11400000, guid: 663328b847f70987da402f791012f374, type: 2}
+  - key: {fileID: 11400000, guid: fb47c04a3f9ecf492b9ef7b027af106a, type: 2}
+    value: {fileID: 11400000, guid: 04f898e4847490182b98c93a64db257b, type: 2}
+  - key: {fileID: 11400000, guid: 714bca2247f4ed3ef8cb3e8f6c089714, type: 2}
+    value: {fileID: 11400000, guid: 7aae926ff511be9ecbe81d7b7881a25c, type: 2}
